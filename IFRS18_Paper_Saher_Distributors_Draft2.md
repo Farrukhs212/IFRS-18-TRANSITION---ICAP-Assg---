@@ -5,7 +5,7 @@
 |---|---|
 | **Prepared for** | Chief Financial Officer and Accounts Department, Saher Distributors Limited (the Company) |
 | **Purpose** | ICAP AI Course – Assignment 1 (IFRS 18 Transition) |
-| **Date** | 6 December 2026 (Draft 2) |
+| **Date** | 6 December 2026 (Draft 2, updated the same day with Company information on the loan covenant, tax rate and cost allocation) |
 | **Company figures** | Only from *The Company Data – Saher Distributors Limited.xlsx* (sheets "Facts" and "P&L"), Rs million, year ended 30 June 2026 |
 
 > **How citations work.** A reference such as **(S1 ¶69)** means *Source S1, paragraph 69*; **(S3 p.1)** means *Source S3, page 1* (PDF page unless stated). All sources, with links, are listed in Section 8. Where no source could be found, the paper says so.
@@ -20,7 +20,7 @@
   * "Operating profit" falls from **1,845 to 1,665** (interest income 140 and dividends 40 move out of it).
   * A new subtotal, **profit before financing and income taxes = 1,920**, appears.
   * EBITDA on the new basis is **1,965** (today we report 2,145).
-  * Loan covenant cover falls from **5.23× to 4.79×** if the lender uses the new operating profit (still above 4×).
+  * **Loan covenant (interest cover ≥ 4.5×)** — on the loan agreement's definition (earnings before interest, tax, depreciation and amortisation) cover is **5.41×** and IFRS 18 does **not** change it; only if the bank mechanically used the new "operating profit" would cover fall to **4.79×** (still a pass, but headroom only Rs 120m).
   * Reported **operating cash flow rises by Rs 220m** (interest paid moves to financing).
 * **What we must do now:** map every ledger account to an IFRS 18 category, restate FY2027 quarter by quarter, agree the covenant definition with the bank, and decide how we define EBITDA (Section 6 and Appendices A–E).
 
@@ -212,14 +212,21 @@ Expenses may be shown by nature, by function or both, but each line uses one bas
 
 ### 4.4 Expenses-by-nature note (¶83)
 
-| Total by nature | Rs m | Line items known from the Excel | Split by line item |
-|---|---:|---|---|
-| Depreciation | 280 | Delivery vehicles in distribution costs | **From ledger** |
-| Amortisation | 20 | Software in administrative expenses | 20 admin (only item stated) — confirm |
-| Employee benefits | 1,150 | Sales staff (distribution), head office staff (administrative) | **From ledger** |
-| Inventory write-downs | 45 | Cost of sales | 45 cost of sales |
+Because Saher presents expenses by function, one note must show the totals of depreciation, amortisation, employee benefits, impairment losses and inventory write-downs, and the amount of each total included in each line item (S1 ¶83).
 
-The Excel does not give the split of depreciation and employee benefits by line; these must come from cost-centre data and are not estimated here (S1 ¶83).
+**Allocation basis (management instruction, 6 December 2026):** depreciation (280) and employee benefits (1,150) are split across the three cost centres **in proportion to each cost centre's total expenses** — cost of sales 14,400 (87.97%), distribution costs 1,350 (8.25%), administrative expenses 620 (3.79%); total 16,370. Amortisation (20, software) stays in administrative expenses and inventory write-downs (45) stay in cost of sales, as stated in the Excel. Amounts are rounded to whole Rs million so that each total agrees.
+
+| Rs million | Cost of sales | Distribution costs | Administrative expenses | **Total** |
+|---|---:|---:|---:|---:|
+| Depreciation | 246 | 23 | 11 | **280** |
+| Amortisation | – | – | 20 | **20** |
+| Employee benefits | 1,012 | 95 | 43 | **1,150** |
+| Inventory write-downs | 45 | – | – | **45** |
+| Impairment losses (IAS 36) | – | – | – | **–** (none in the data) |
+
+*Working:* depreciation 280 × 14,400 ÷ 16,370 = 246.3; × 1,350 ÷ 16,370 = 23.1; × 620 ÷ 16,370 = 10.6. Employee benefits 1,150 × same ratios = 1,011.6; 94.8; 43.6.
+
+> **Caution for the auditors' review:** ¶83 asks for the amounts actually *included* in each line item (S1 ¶83). A proportional split is a practical estimate; it should be replaced by actual cost-centre postings once the ledger tagging in Appendix A is live (for example, vehicle depreciation is known to sit in distribution costs and may exceed the 23 allocated here).
 
 ### 4.5 Cash flow statement effect (IAS 7)
 
@@ -246,19 +253,37 @@ Operating cash flow **+220**, investing **+175**, financing **−395**; total ca
 
 Keeping 2,145 means an audited MPM note (Appendix C). Switching to 1,965 avoids the note but reduces reported EBITDA by 8.4% for presentation reasons only.
 
-**Adjusted profit after tax** (profit excluding the gain on disposal of vehicles, net of tax) is published and not in ¶118, so it **is an MPM** (S1 ¶¶117–119). Reconciliation: 1,060 − 30 + tax effect. The Excel does not give the tax rate on this gain; *illustration only* at the average rate in the Excel (450 ÷ 1,510 = 29.8%): tax effect ≈ 9, Adjusted PAT ≈ **1,039**.
+**Adjusted profit after tax** (profit excluding the gain on disposal of vehicles, net of tax) is published and not in ¶118, so it **is an MPM** (S1 ¶¶117–119). Reconciliation, using the Company's overall tax rate as instructed by management (450 ÷ 1,510 = **29.8%**): profit for the year 1,060 − gain 30 + tax on the gain 8.9 (30 × 29.8%) = **Adjusted PAT 1,039** (S1 ¶123).
 
-### 4.7 Loan covenant (EBITDA ≥ 4 × finance costs)
+### 4.7 Loan covenant (interest cover ≥ 4.5×)
 
-Minimum EBITDA = 4 × 410 = **1,640**.
+**Covenant terms (confirmed by the Company, 6 December 2026):** interest cover — covenant EBITDA ÷ finance costs — must be **at least 4.5 times**, and covenant EBITDA means **earnings before interest, tax, depreciation and amortisation**. *(The Excel "Facts" sheet says 4 times; the loan agreement figure of 4.5 times, as confirmed by the Company, is used here. The loan agreement itself is not in the folder.)*
 
-| Covenant EBITDA basis | EBITDA | Cover | Headroom (Rs m) | EBITDA could fall by |
-|---|---:|---:|---:|---:|
-| A. Today's definition | 2,145 | **5.23×** | 505 | 23.5% |
-| B. IFRS 18 operating profit + D&A | 1,965 | **4.79×** | 325 | 16.5% |
-| C. PBFIT + D&A | 2,220 | 5.41× | 580 | 26.1% |
+Minimum covenant EBITDA = 4.5 × finance costs 410 = **1,845**.
 
-Saher passes in all cases, but basis B removes Rs 180m of headroom with no change in the business. **The loan agreement is not in the folder, so its definitions and any frozen GAAP clause cannot be confirmed.** Finance costs (410) equal the IFRS 18 financing total in both layouts.
+**Covenant EBITDA under the agreement's definition**
+
+| Rs million | IAS 1 layout (today) | IFRS 18 layout |
+|---|---:|---:|
+| Profit before taxation | 1,510 | 1,510 |
+| Add: interest (finance costs / financing category) | 410 | 410 |
+| Add: depreciation and amortisation | 300 | 300 |
+| **Covenant EBITDA** | **2,220** | **2,220** |
+| Interest cover (÷ 410) | **5.41×** | **5.41×** |
+| Headroom over 1,845 | 375 | 375 |
+
+Because the definition starts from earnings (profit before tax) and adds back interest, it is **not affected by IFRS 18**: profit before tax and finance costs are identical in both layouts (Section 4.3). Covenant EBITDA could fall by **16.9%** before a breach.
+
+**Sensitivity — other ways the bank might read the definition**
+
+| Basis | EBITDA | Cover | Headroom over 1,845 | Room to fall | Result |
+|---|---:|---:|---:|---:|---|
+| A. Agreement definition, interest = finance costs 410 | 2,220 | 5.41× | 375 | 16.9% | Pass |
+| B. Agreement definition, interest = net of interest income 140 | 2,080 | 5.07× | 235 | 11.3% | Pass |
+| C. Saher's investor EBITDA (old operating profit + D&A) | 2,145 | 5.23× | 300 | 14.0% | Pass |
+| D. New IFRS 18 operating profit + D&A (mechanical reading) | 1,965 | 4.79× | **120** | **6.1%** | Pass — thin |
+
+Saher passes on every reading. The risk is basis D: if the bank simply takes the new "operating profit" line from the IFRS 18 accounts, headroom shrinks from 375 to 120 with no change in the business. The difference between C and A is the share of profit of the associate (75), which is in profit before tax but was never in Saher's old operating profit.
 
 ### 4.8 Investor briefings
 
@@ -275,9 +300,9 @@ Saher passes in all cases, but basis B removes Rs 180m of headroom with no chang
 | Team | What changes in daily work |
 |---|---|
 | General ledger | Every P&L account gets an IFRS 18 category tag (Appendix A); split "Other income" into operating and investing accounts |
-| Cost accounting | Track depreciation and staff costs by function line for the ¶83 note |
+| Cost accounting | Apply the proportional split of depreciation and staff costs (Section 4.4) for FY2027; move to actual cost-centre postings for FY2028 |
 | Treasury | Tag interest paid/received and dividends for the new cash flow classes |
-| Tax | Compute tax effect of each MPM reconciling item |
+| Tax | Compute tax effect of each MPM reconciling item at the overall rate (29.8% in FY2026) |
 | Financial reporting | New P&L/cash flow templates; ¶C3 and ¶C5 reconciliations; MPM note |
 | Investor relations | Align EBITDA/Adjusted PAT definitions with the MPM note |
 
@@ -288,9 +313,9 @@ Saher passes in all cases, but basis B removes Rs 180m of headroom with no chang
 1. **Restate FY2027 now, quarter by quarter** — start with the closed September 2026 quarter (S1 ¶¶C2–C5). Use the plan in Appendix B.
 2. **Approve the category mapping** (Appendix A) through the Audit Committee and agree it with the auditors before 31 March 2027.
 3. **Redefine EBITDA as IFRS 18 operating profit + D&A (1,965)** — it falls outside the MPM regime (S1 ¶118(b)) and is comparable with peers. If the Board keeps 2,145, adopt the draft note in Appendix C (S1 ¶¶122–123).
-4. **Agree the covenant basis with the bank in writing** — old basis (5.23×) or new (4.79×); check for a frozen GAAP clause; update covenant forecasts to the 1,640 floor.
-5. **Prepare the Adjusted PAT MPM note** with the actual tax rate on the vehicle gain; document any future definition change (S1 ¶¶123–125).
-6. **Set up cost-centre reporting** for the ¶83 note (S1 ¶83).
+4. **Confirm the covenant calculation with the bank in writing** — that covenant EBITDA is profit before tax + finance costs + D&A (2,220; 5.41× against 4.5×), that "interest" means total finance costs (not net of interest income), and that the IFRS 18 "operating profit" line will **not** be used as the starting point (which would give 4.79× and only Rs 120m headroom). Update covenant forecasts to the 1,845 floor (Section 4.7).
+5. **Prepare the Adjusted PAT MPM note** using the overall tax rate of 29.8% for the vehicle gain (tax 8.9; Adjusted PAT 1,039); document any future definition change (S1 ¶¶123–125).
+6. **Use the proportional split for FY2027 (Section 4.4), then move to actual cost-centre postings** for the ¶83 note before the FY2028 audit (S1 ¶83).
 7. **Rebuild the cash flow statement** from operating profit and reclassify interest and dividends (S1, IAS 7 ¶¶18(b), 33A, 34A) — template in Appendix D.
 8. **Replace "Other income/expenses"** with precise labels and disaggregate material items (S1 ¶¶41–43; S6 p.14).
 9. **Investor relations:** publish the IAS 1 → IFRS 18 bridge with FY2027 results; inventory all public measures that may become MPMs (S1 ¶¶117, 119).
@@ -321,9 +346,11 @@ IFRS 18 leaves Saher's profit at Rs 1,060m but changes what readers see: operati
 | **S9** | ICAP, "Financial Reporting Standards" page | https://temp.icap.org.pk/standards |
 | **S10** | IFRS Foundation, Jurisdiction profile — Pakistan | https://www.ifrs.org/use-around-the-world/use-of-ifrs-standards-by-jurisdiction/view-jurisdiction/pakistan |
 | **S11** | IFRIC Update, March 2026 — decision to finalise updates to agenda decisions on non-income taxes (subject to IASB) | https://www.ifrs.org/news-and-events/updates/ifric/2026/ifric-update-march-2026/ |
+| **S12** | IAS 7 *Statement of Cash Flows* ¶¶16(b), 35 (pre-IFRS 18 text) in Commission Regulation (EU) 2023/1803, Annex | https://eur-lex.europa.eu/eli/reg/2023/1803/oj |
 | Data | *The Company Data – Saher Distributors Limited.xlsx*, sheets "Facts" and "P&L" | Folder |
+| Company | Instructions from the Company, 6 December 2026: covenant interest cover ≥ 4.5× with EBITDA = earnings before interest, tax, depreciation and amortisation; vehicle-gain tax at the overall rate; depreciation and staff costs split in proportion to cost-centre expenses | Conversation record |
 
-**Limitations:** no SECP/ICAP source on early adoption; loan agreement and tax rate on the vehicle gain not provided; line-item split of depreciation and employee benefits not in the data; full cash flow statement not in the data; FY2026 used as a dry run — the actual comparative is FY2027.
+**Limitations:** no SECP/ICAP source on early adoption; the loan agreement itself is not in the folder — covenant terms (4.5×, EBITDA definition) are as confirmed by the Company on 6 December 2026; the ¶83 split of depreciation and employee benefits is a proportional estimate per management instruction; the full cash flow statement is not in the data; FY2026 is used as a dry run — the actual comparative is FY2027.
 
 ---
 
@@ -336,11 +363,11 @@ IFRS 18 leaves Saher's profit at Rs 1,060m but changes what readers see: operati
 | Excel line / component | GL account(s) | Amount FY2026 (Rs m) | IFRS 18 category | New P&L line | Cash flow class (if cash) | Note |
 |---|---|---:|---|---|---|---|
 | Revenue | | 18,000 | Operating | Revenue | Operating | |
-| Cost of sales (incl. write-downs 45) | | (14,400) | Operating | Cost of sales | Operating | ¶83: write-downs 45 |
-| Distribution costs (fleet, sales staff, vehicle depreciation) | | (1,350) | Operating | Distribution costs | Operating | ¶83: depreciation, employee benefits |
-| Administrative expenses (head office staff, rent, IT, software amortisation) | | (620) | Operating | Administrative expenses | Operating | ¶83: amortisation, employee benefits |
+| Cost of sales (incl. write-downs 45) | | (14,400) | Operating | Cost of sales | Operating | ¶83: depreciation 246, employee benefits 1,012, write-downs 45 |
+| Distribution costs (fleet, sales staff, vehicle depreciation) | | (1,350) | Operating | Distribution costs | Operating | ¶83: depreciation 23, employee benefits 95 |
+| Administrative expenses (head office staff, rent, IT, software amortisation) | | (620) | Operating | Administrative expenses | Operating | ¶83: depreciation 11, amortisation 20, employee benefits 43 |
 | Scrap sales | | 100 | Operating | Other operating income | Operating | |
-| Gain on disposal of delivery vehicles | | 30 | Operating | Other operating income | Proceeds: Investing | Non-cash adjustment in operating |
+| Gain on disposal of delivery vehicles | | 30 | Operating | Other operating income | Proceeds: Investing (IAS 7 ¶16(b)) | Deduct as non-cash item in operating |
 | Profit on bank deposits and T-bills | | 140 | Investing | Interest income | Investing (received 135) | |
 | Dividends from listed shares | | 40 | Investing | Dividend income | Investing (received 40) | |
 | WPPF / WWF | | (70) | Operating | Other operating expenses | Operating | |
@@ -348,7 +375,7 @@ IFRS 18 leaves Saher's profit at Rs 1,060m but changes what readers see: operati
 | Share of profit of associate | | 75 | Investing | Share of profit of associate | Non-cash adjustment | |
 | Interest — running finance and term loan | | (350) | Financing | Interest on borrowings | Financing (paid) | |
 | Interest — lease liabilities | | (60) | Financing | Interest on lease liabilities | Financing (paid) | |
-| Taxation | | (450) | Income taxes | Income tax expense | Operating | |
+| Taxation | | (450) | Income taxes | Income tax expense | Operating (IAS 7 ¶35) | Separate line |
 
 ## Appendix B — Timeline and owners
 
@@ -358,7 +385,7 @@ IFRS 18 leaves Saher's profit at Rs 1,060m but changes what readers see: operati
 | 2 | Restate quarter ended 30 Sep 2026 on IFRS 18 basis | Financial Reporting Manager | 28 Feb 2027 |
 | 3 | Restate quarter ended 31 Dec 2026 (and cumulative 6 months) | Financial Reporting Manager | 28 Feb 2027 |
 | 4 | Mapping and EBITDA policy approved by Audit Committee; agreed with auditors | CFO | 31 Mar 2027 |
-| 5 | Obtain loan agreement; agree covenant basis with bank in writing | Treasury Manager / CFO | 31 Mar 2027 |
+| 5 | Confirm covenant EBITDA calculation (PBT + finance costs + D&A; 4.5× floor) with the bank in writing | Treasury Manager / CFO | 31 Mar 2027 |
 | 6 | Cost-centre reporting live for ¶83 note | Cost Accountant / IT | 30 Apr 2027 |
 | 7 | Restate quarter ended 31 Mar 2027 (and cumulative 9 months) | Financial Reporting Manager | 31 May 2027 |
 | 8 | Restate full FY2027; prepare ¶C3 reconciliation; draft MPM note | Financial Reporting Manager / Tax Manager | Aug 2027 (with FY2027 close) |
@@ -370,26 +397,28 @@ IFRS 18 leaves Saher's profit at Rs 1,060m but changes what readers see: operati
 
 > **Note X — Management-defined performance measures**
 >
-> The Company uses the following measures in its investor briefings to communicate management's view of its performance. These measures are not defined by IFRS Accounting Standards and are not necessarily comparable with measures sharing similar labels or descriptions used by other entities (S1 ¶122).
+> The Company uses the following measures in its investor briefings to communicate management's view of an aspect of its financial performance. These measures are not defined by IFRS Accounting Standards and are not necessarily comparable with measures sharing similar labels or descriptions used by other entities (S1 ¶122).
 >
-> **EBITDA** — operating profit before depreciation and amortisation, plus interest and dividend income. Management considers it useful as an indicator of cash-generating capacity and it is used in the Company's loan covenant.
+> **EBITDA** — operating profit before depreciation and amortisation, plus interest income and dividend income. Management considers it a useful indicator of cash-generating capacity.
 >
-> **Adjusted profit after tax** — profit for the year excluding the gain on disposal of delivery vehicles, net of tax. Management considers it useful because the gain is not part of recurring trading.
+> **Adjusted profit after tax** — profit for the year excluding the gain on disposal of delivery vehicles, net of tax. Management considers it useful because the gain does not arise from recurring trading.
 >
-> | Reconciliation (Rs m) | Amount | Tax effect | NCI effect |
+> **Reconciliations (Rs million).** Tax effects are calculated at the Company's overall tax rate of 29.8% (income tax expense 450 ÷ profit before tax 1,510), as determined by management. The Company has no non-controlling interests.
+>
+> | | Amount | Income tax effect | NCI effect |
 > |---|---:|---:|---:|
 > | **Operating profit (IFRS 18)** | **1,665** | | |
-> | Add: depreciation | 280 | *[tax team]* | n/a |
-> | Add: amortisation | 20 | *[tax team]* | n/a |
-> | Add: interest income on bank deposits and T-bills | 140 | *[tax team]* | n/a |
-> | Add: dividend income | 40 | *[tax team]* | n/a |
+> | Add: depreciation | 280 | (83.4) | – |
+> | Add: amortisation | 20 | (6.0) | – |
+> | Add: interest income on bank deposits and T-bills | 140 | (41.7) | – |
+> | Add: dividend income | 40 | (11.9) | – |
 > | **EBITDA** | **2,145** | | |
 > | | | | |
 > | **Profit for the year (IFRS 18)** | **1,060** | | |
-> | Less: gain on disposal of delivery vehicles | (30) | *[tax team; ≈9 at 29.8% illustration]* | n/a |
-> | **Adjusted profit after tax** | **≈1,039** *(illustrative)* | | |
+> | Less: gain on disposal of delivery vehicles | (30) | 8.9 | – |
+> | **Adjusted profit after tax** | **1,039** | | |
 >
-> *(Format follows S1 ¶123; tax effects must be computed by the tax team. Saher has no non-controlling interests in the data.)*
+> *(Format follows S1 ¶123. If EBITDA is redefined as IFRS 18 operating profit + D&A = 1,965, it is listed in ¶118(b), is not an MPM, and only Adjusted profit after tax remains in this note.)*
 
 ## Appendix D — Cash flow statement template (amended IAS 7)
 
